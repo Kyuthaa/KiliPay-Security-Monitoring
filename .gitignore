@@ -1,0 +1,35 @@
+
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+
+# Generated application outputs
+output/
+data/processed/
+
+# Local evidence transcripts
+evidence/day5/*.txt
+
+# Log files
+*.log
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# JetBrains IDE settings
+.idea/
+
+evidence/**/*.txt

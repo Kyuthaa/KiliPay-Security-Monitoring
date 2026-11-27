@@ -1,0 +1,101 @@
+
+[
+    {
+        "event_id": "TEST-001",
+        "timestamp": "2026-11-23T19:00:00+00:00",
+        "asset_id": "ADM-JUMP-01",
+        "event_type": "privileged_activity",
+        "username": "soc.admin",
+        "source_ip": "192.0.2.50",
+        "result": "success",
+        "is_privileged": true,
+        "activity": "Administrative session outside business hours"
+    },
+    {
+        "event_id": "TEST-002",
+        "timestamp": "2026-11-23T11:00:00+00:00",
+        "asset_id": "WORK-POOL-01",
+        "event_type": "endpoint_activity",
+        "username": "employee01",
+        "source_ip": "192.0.2.51",
+        "result": "success",
+        "unusual_activity": true,
+        "valid_account_misuse": true
+    },
+    {
+        "event_id": "TEST-003",
+        "timestamp": "2026-11-23T12:00:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "failure"
+    },
+    {
+        "event_id": "TEST-004",
+        "timestamp": "2026-11-23T12:01:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "failure"
+    },
+    {
+        "event_id": "TEST-005",
+        "timestamp": "2026-11-23T12:02:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "failure"
+    },
+    {
+        "event_id": "TEST-006",
+        "timestamp": "2026-11-23T12:03:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "failure"
+    },
+    {
+        "event_id": "TEST-007",
+        "timestamp": "2026-11-23T12:04:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "failure"
+    },
+    {
+        "event_id": "TEST-008",
+        "timestamp": "2026-11-23T12:05:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "admin",
+        "source_ip": "198.51.100.60",
+        "result": "success"
+    },
+    {
+        "event_id": "TEST-009",
+        "timestamp": "2026-11-23T13:00:00+00:00",
+        "asset_id": "PAY-CORE-01",
+        "event_type": "configuration_change",
+        "username": "platform.admin",
+        "source_ip": "192.0.2.70",
+        "result": "success",
+        "is_privileged": true,
+        "authorized": true
+    },
+    {
+        "event_id": "TEST-010",
+        "timestamp": "2026-11-23T13:10:00+00:00",
+        "asset_id": "PAY-CORE-02",
+        "event_type": "ledger_modification",
+        "username": "finance.admin",
+        "source_ip": "192.0.2.71",
+        "result": "success",
+        "is_privileged": true,
+        "authorized": true
+    }
+]

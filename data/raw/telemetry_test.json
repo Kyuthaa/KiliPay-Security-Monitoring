@@ -1,0 +1,56 @@
+
+[
+    {
+        "event_id": "TEL-001",
+        "timestamp": "2026-11-23T09:00:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "employee01",
+        "source_ip": "192.0.2.80",
+        "result": "success"
+    },
+    {
+        "event_id": "TEL-002",
+        "timestamp": "INVALID_TIMESTAMP",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "employee02",
+        "source_ip": "192.0.2.81",
+        "result": "success"
+    },
+    {
+        "event_id": "TEL-003",
+        "timestamp": "2026-11-23T09:10:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "employee03",
+        "source_ip": "not-an-ip-address",
+        "result": "success"
+    },
+    {
+        "event_id": "TEL-004",
+        "timestamp": "2026-11-23T09:15:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "employee04",
+        "source_ip": "192.0.2.84",
+        "result": "success"
+    },
+    {
+        "event_id": "TEL-004",
+        "timestamp": "2026-11-23T09:16:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "username": "employee04",
+        "source_ip": "192.0.2.84",
+        "result": "success"
+    },
+    {
+        "event_id": "TEL-005",
+        "timestamp": "2026-11-23T09:20:00+00:00",
+        "asset_id": "AUTH-GW-01",
+        "event_type": "authentication",
+        "source_ip": "192.0.2.85",
+        "result": "success"
+    }
+]

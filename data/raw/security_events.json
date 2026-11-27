@@ -1,0 +1,125 @@
+
+{
+    "events": [
+        {
+            "event_id": "EVT-001",
+            "timestamp": "2026-11-23T08:15:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "james.mwangi",
+            "source_ip": "192.0.2.10",
+            "result": "success",
+            "details": "Normal employee login"
+        },
+        {
+            "event_id": "EVT-002",
+            "timestamp": "2026-11-23T08:20:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "sarah.kimani",
+            "source_ip": "192.0.2.11",
+            "result": "success",
+            "details": "Normal employee login"
+        },
+        {
+            "event_id": "EVT-003",
+            "timestamp": "2026-11-23T09:00:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "admin",
+            "source_ip": "198.51.100.25",
+            "result": "failure",
+            "details": "Failed authentication attempt"
+        },
+        {
+            "event_id": "EVT-004",
+            "timestamp": "2026-11-23T09:01:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "admin",
+            "source_ip": "198.51.100.25",
+            "result": "failure",
+            "details": "Failed authentication attempt"
+        },
+        {
+            "event_id": "EVT-005",
+            "timestamp": "2026-11-23T09:02:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "admin",
+            "source_ip": "198.51.100.25",
+            "result": "failure",
+            "details": "Failed authentication attempt"
+        },
+        {
+            "event_id": "EVT-006",
+            "timestamp": "2026-11-23T09:03:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "admin",
+            "source_ip": "198.51.100.25",
+            "result": "failure",
+            "details": "Failed authentication attempt"
+        },
+        {
+            "event_id": "EVT-007",
+            "timestamp": "2026-11-23T09:04:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "admin",
+            "source_ip": "198.51.100.25",
+            "result": "failure",
+            "details": "Failed authentication attempt"
+        },
+        {
+            "event_id": "EVT-008",
+            "timestamp": "2026-11-23T10:15:00+00:00",
+            "asset_id": "ADM-JUMP-01",
+            "event_type": "privileged_activity",
+            "username": "soc.admin",
+            "source_ip": "192.0.2.20",
+            "result": "success",
+            "details": "Privileged session opened"
+        },
+        {
+            "event_id": "EVT-009",
+            "timestamp": "2026-11-23T10:20:00+00:00",
+            "asset_id": "PAY-CORE-01",
+            "event_type": "configuration_change",
+            "username": "unknown.user",
+            "source_ip": "203.0.113.40",
+            "result": "success",
+            "details": "Payment configuration modified; authorization not recorded"
+        },
+        {
+            "event_id": "EVT-010",
+            "timestamp": "2026-11-23T11:00:00+00:00",
+            "asset_id": "PAY-CORE-02",
+            "event_type": "ledger_modification",
+            "username": "unknown.user",
+            "source_ip": "203.0.113.41",
+            "result": "success",
+            "details": "Ledger record modification; authorization not recorded"
+        },
+        {
+            "event_id": "EVT-011",
+            "timestamp": "2026-11-23T11:30:00+00:00",
+            "asset_id": "WORK-POOL-01",
+            "event_type": "endpoint_activity",
+            "username": "employee01",
+            "source_ip": "192.0.2.30",
+            "result": "success",
+            "details": "Normal endpoint activity"
+        },
+        {
+            "event_id": "EVT-012",
+            "timestamp": "2026-11-23T12:00:00+00:00",
+            "asset_id": "AUTH-GW-01",
+            "event_type": "authentication",
+            "username": "james.mwangi",
+            "source_ip": "192.0.2.10",
+            "result": "success",
+            "details": "Normal employee login"
+        }
+    ]
+}
